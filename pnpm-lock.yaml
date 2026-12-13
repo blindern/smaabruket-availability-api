@@ -198,8 +198,8 @@ importers:
         specifier: ^1.4.11
         version: 1.4.11(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.3.0)(openapi-types@12.1.3)(typescript@6.0.3))
       '@googleapis/sheets':
-        specifier: 18.1.3
-        version: 18.1.3
+        specifier: 18.3.0
+        version: 18.3.0
       '@opentelemetry/exporter-trace-otlp-proto':
         specifier: ^0.302.0
         version: 0.302.0(@opentelemetry/api@1.10.0)
@@ -325,8 +325,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@googleapis/sheets@18.1.3':
-    resolution: {integrity: sha512-UKjzBEzTFHe6ysPSL8mVMApbG5k8kXHZ/yWf7XR3qWb+GZGtsWAtDnCh4XVbLLWwUJfeU/9BcKkslpTQw10y3w==}
+  '@googleapis/sheets@18.3.0':
+    resolution: {integrity: sha512-4Yj2MSnUPzPbAXIZeH6T9ULaMGkNs1T9RMziHOZIEJFEcop397tkmqzSuIcsX/2LHMk8nSj7xt1Drp/psq8Omw==}
     engines: {node: '>=22.0.0'}
 
   '@grpc/grpc-js@1.14.7':
@@ -1840,7 +1840,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@googleapis/sheets@18.1.3':
+  '@googleapis/sheets@18.3.0':
     dependencies:
       googleapis-common: 9.3.1
     transitivePeerDependencies:
