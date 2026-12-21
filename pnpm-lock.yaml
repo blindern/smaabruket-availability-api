@@ -190,13 +190,13 @@ importers:
     dependencies:
       '@elysiajs/cors':
         specifier: 1.4.3
-        version: 1.4.3(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
+        version: 1.4.3(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
       '@elysiajs/node':
         specifier: 1.4.5
-        version: 1.4.5(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
+        version: 1.4.5(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
       '@elysiajs/opentelemetry':
         specifier: ^1.4.11
-        version: 1.4.11(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
+        version: 1.4.11(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))
       '@googleapis/sheets':
         specifier: 18.3.0
         version: 18.3.0
@@ -207,8 +207,8 @@ importers:
         specifier: ^2.9.0
         version: 2.12.2(@opentelemetry/api@1.10.0)
       elysia:
-        specifier: 1.4.32
-        version: 1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
+        specifier: 1.4.33
+        version: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
       google-auth-library:
         specifier: 11.4.1
         version: 11.4.1
@@ -1004,8 +1004,8 @@ packages:
   ecdsa-sig-formatter@1.0.11:
     resolution: {integrity: sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==}
 
-  elysia@1.4.32:
-    resolution: {integrity: sha512-pSWBPKJe0t24r6oQydL8xmFnbOOVs0bXN1ShIwSPxXJbE/z9NRRXs8FigQRhXyjdbi3YSuJgEKe22BVx4cU99w==}
+  elysia@1.4.33:
+    resolution: {integrity: sha512-JaUeXZCKDqO80pzkLAc8/78RpqoBFmFCwGcDjy8a0c0ODPc0H3ueKP58CVkMRp442bjGSLdNIM0Klq7abC0zSw==}
     peerDependencies:
       '@sinclair/typebox': '>= 0.34.0 < 1'
       '@types/bun': '>= 1.2.0'
@@ -1780,22 +1780,22 @@ snapshots:
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
-  '@elysiajs/cors@1.4.3(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
+  '@elysiajs/cors@1.4.3(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
     dependencies:
-      elysia: 1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
+      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
 
-  '@elysiajs/node@1.4.5(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
+  '@elysiajs/node@1.4.5(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
     dependencies:
       crossws: 0.4.17(srvx@0.11.22)
-      elysia: 1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
+      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
       srvx: 0.11.22
 
-  '@elysiajs/opentelemetry@1.4.11(elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
+  '@elysiajs/opentelemetry@1.4.11(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3))':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/instrumentation': 0.200.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-node': 0.200.0(@opentelemetry/api@1.10.0)
-      elysia: 1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
+      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -2527,7 +2527,7 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  elysia@1.4.32(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3):
+  elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@22.4.0)(openapi-types@13.0.0)(typescript@6.0.3):
     dependencies:
       '@sinclair/typebox': 0.34.52
       cookie: 1.1.1
