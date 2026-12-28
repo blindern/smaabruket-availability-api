@@ -1,6 +1,6 @@
 import { sheets_v4 } from "@googleapis/sheets"
 import { record, setAttributes } from "@elysiajs/opentelemetry"
-import { GoogleAuth } from "google-auth-library"
+import { JWT } from "google-auth-library"
 
 const cacheExpireSeconds = 900
 
@@ -121,8 +121,8 @@ export class Availability {
     setAttributes({ "cache.hit": false })
 
     const res = await record("google.sheets.get", async () => {
-      const auth = new GoogleAuth({
-        keyFilename: "credentials.json",
+      const auth = new JWT({
+        keyFile: "credentials.json",
         scopes: ["https://www.googleapis.com/auth/spreadsheets.readonly"],
       })
 
