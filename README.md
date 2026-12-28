@@ -7,7 +7,7 @@ https://foreningenbs.no/smaabruket-availability-api/availability?first=2018-01-0
 ## Development
 
 ```bash
-corepacke enable
+npm install -g pnpm
 pnpm install
 # Using the test spreadsheet here.
 export SPREADSHEET_ID='1RDCajU73u3TRhUv1M5DQchO_V7YgwTqdf5MZsMuIRfs'
